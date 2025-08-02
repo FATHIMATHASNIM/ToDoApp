@@ -25,6 +25,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
+        <header style={{ padding: '1rem', background: '#333', color: 'white' }}>Smart To-Do</header>
         {children}
       </body>
     </html>
